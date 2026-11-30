@@ -1,0 +1,41 @@
+:root{--bg:#fff;--fg:#1b1f24;--mut:#4a5560;--ac:#1d4ed8;--bd:#d0d7de;--warn-bg:#fff4cc;--warn-bd:#c79a00;--card:#f6f8fa}
+@media (prefers-color-scheme:dark){:root{--bg:#10151a;--fg:#e8edf2;--mut:#a9b4bf;--ac:#8ab4ff;--bd:#2c3640;--warn-bg:#3a3000;--warn-bd:#c79a00;--card:#18202a}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:1.0625rem/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--ac)}a:focus-visible,summary:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:var(--bg);padding:8px;z-index:9}
+header,main,footer{max-width:46rem;margin:0 auto;padding:0 1rem}
+header{padding-top:1rem;padding-bottom:.5rem;border-bottom:1px solid var(--bd)}
+header strong{font-size:1.25rem}
+nav ul{list-style:none;display:flex;flex-wrap:wrap;gap:.25rem 1rem;margin:.5rem 0 0;padding:0}
+nav a{display:inline-block;padding:.35rem 0}
+h1{font-size:1.75rem;line-height:1.25;margin-top:1.5rem}h2{font-size:1.3rem;margin-top:2rem}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:8px;padding:.75rem 1rem;margin:1rem 0}
+.todo{background:var(--warn-bg);border:2px solid var(--warn-bd);border-radius:8px;padding:.75rem 1rem;margin:1rem 0;font-weight:600}
+table{border-collapse:collapse;width:100%;display:block;overflow-x:auto}
+th,td{border:1px solid var(--bd);padding:.4rem .6rem;text-align:left;vertical-align:top}
+footer{padding-top:1.5rem;padding-bottom:2rem;margin-top:2rem;border-top:1px solid var(--bd);color:var(--mut);font-size:.95rem}
+/* Página inicial (marca Beagow: ouro #FFC53D, índigo #5B3DF5, tinta #1B1740) */
+.inicio{--ouro:#FFC53D;--indigo:#5B3DF5;--tinta:#1B1740;--chip:#F3F1FF}
+@media (prefers-color-scheme:dark){.inicio{--chip:#1e1a40}}
+.inicio .marca{display:inline-flex;align-items:center;gap:.5rem;color:var(--fg);text-decoration:none;min-height:44px}
+.inicio .marca img{border-radius:10px}
+.inicio nav a{padding:.6rem .1rem;min-height:44px}
+.hero{padding-top:.5rem}
+.hero h1{margin-bottom:.75rem;font-size:2rem}
+.slogan{display:block;font-size:1.25rem;font-weight:700;color:var(--mut)}
+.hero-arte{display:block;width:100%;height:auto;border-radius:16px;margin:.5rem 0 1rem}
+.lead{font-size:1.15rem}
+.botao{display:inline-block;background:var(--indigo);color:#fff;font-weight:700;text-decoration:none;padding:.8rem 1.4rem;border-radius:999px;min-height:48px}
+.botao:hover{background:#4a2fe0}
+.botao:focus-visible{outline:3px solid var(--fg);outline-offset:3px}
+@media (prefers-color-scheme:dark){.botao{background:var(--ouro);color:var(--tinta)}.botao:hover{background:#ffd56b}}
+.chips,.selos{list-style:none;display:flex;flex-wrap:wrap;gap:.5rem;padding:0;margin:1rem 0}
+.chips li{background:var(--chip);border:1px solid var(--bd);border-radius:999px;padding:.4rem .9rem;font-weight:600}
+.selos li{background:var(--ouro);color:var(--tinta);border-radius:999px;padding:.45rem 1rem;font-weight:700}
+.passos{padding-left:1.4rem}.passos li{margin:.6rem 0}
+.cartoes{display:grid;gap:.75rem}
+.cartoes .card{margin:0;border-radius:12px}
+.card h3{margin:.25rem 0;font-size:1.1rem}.card p{margin:.25rem 0 .5rem}
+footer nav ul{margin:0 0 .5rem}
+@media (min-width:40rem){.hero h1{font-size:2.5rem}.cartoes{grid-template-columns:1fr 1fr}}
