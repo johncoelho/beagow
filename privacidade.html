@@ -21,9 +21,9 @@
 </header>
 <main id="conteudo">
 <h1>Política de privacidade</h1>
-<p>Este texto descreve o que o Beagow faz hoje com os dados. Ele é uma versão de trabalho e ainda tem pontos que dependem de decisão jurídica, marcados abaixo.</p>
+<p>Este texto descreve o que o Beagow faz hoje com os dados. Ele ainda não passou por revisão jurídica.</p>
 
-<div class="todo" role="note">[A DEFINIR PELO JOHN: consentimento do responsável, LGPD art. 14 — issue #10]</div>
+<p><strong>Menores de idade:</strong> veja a seção "Crianças e adolescentes". Para jogar sem turma, o aluno declara ter 13 anos ou mais e que o responsável leu o aviso do aplicativo. Isso é uma declaração do próprio aluno, não um consentimento verificado.</p>
 
 <h2>Em linguagem simples (para o aluno)</h2>
 <ul>
@@ -37,7 +37,7 @@
 </ul>
 
 <h2>Quem trata os dados</h2>
-<p>O Beagow é operado pelo projeto IA4STUDANTS. Controlador e encarregado (DPO): <strong>[A DEFINIR PELO JOHN: identificação do controlador e do encarregado pelo tratamento de dados]</strong>. Contato: <a href="suporte.html">página de suporte</a>.</p>
+<p>O Beagow é mantido pelo projeto IA4STUDANTS. Controlador dos dados e encarregado pelo tratamento de dados pessoais (DPO): <strong>o desenvolvedor do Beagow (pessoa física)</strong>. Contato do controlador e do encarregado: <a href="suporte.html">página de suporte</a>. Os chamados são públicos: não escreva dados pessoais neles.</p>
 <p>O Beagow se chamava IA4STUDANTS. Só o nome mudou: é o mesmo serviço, e o tratamento de dados descrito nesta política é o mesmo.</p>
 
 <h2>Quais dados são tratados</h2>
@@ -69,9 +69,9 @@
 <li><strong>OpenRouter e os provedores de inteligência artificial que ele usa</strong>: recebem o conteúdo do exercício quando o aluno pede uma pista ao Darwin. Veja a seção "Darwin: as pistas com inteligência artificial" abaixo.</li>
 <li><strong>Anthropic (inteligência artificial de terceiros)</strong>: cada mensagem do aluno ao tutor, junto com parte da conversa anterior (até 16 mensagens), a matéria, a série e o tópico da turma, é enviada à Anthropic para gerar a resposta do tutor. O nome do aluno não faz parte do que é enviado. Alunos não devem escrever dados pessoais nas conversas.</li>
 </ul>
-<p>Hospedagem do site e do aplicativo: <strong>[A DEFINIR: provedor de hospedagem do servidor do aplicativo]</strong>. Este site informativo é hospedado no GitHub Pages.</p>
+<p>Hospedagem: o servidor do aplicativo (a API) e o site do jogo ficam na <strong>Vercel</strong>. Este site informativo é hospedado no <strong>GitHub Pages</strong> e não recebe dados do aplicativo.</p>
 <p>Não vendemos dados, não os usamos para publicidade e não os compartilhamos com mais ninguém além dos operadores acima.</p>
-<p>Localização dos servidores e transferência internacional de dados: <strong>[A DEFINIR PELO JOHN: país dos servidores do Supabase e da Anthropic e base legal da transferência internacional]</strong>.</p>
+<p>Localização dos servidores: o banco de dados (Supabase) fica nos <strong>Estados Unidos</strong> (região us-east-2, Ohio) e o servidor do aplicativo (Vercel) roda nos <strong>Estados Unidos</strong> (região iad1, Washington, D.C.). A Anthropic e os provedores acessados pelo OpenRouter também tratam os dados fora do Brasil. Por isso há transferência internacional de dados (LGPD, art. 33), limitada ao necessário para o serviço funcionar.</p>
 
 <h2>Darwin: as pistas com inteligência artificial</h2>
 <p>O Darwin é o beagle que dá pistas quando o aluno trava num exercício. Ele só aparece se o aluno tocar nele: usar o Darwin é opcional, e o jogo funciona normalmente sem ele. O Darwin não tem caixa de texto, então o aluno não escreve nada para ele.</p>
@@ -86,17 +86,17 @@
 <p><strong>Nós não guardamos</strong> o que é enviado nem a resposta da inteligência artificial. Antes de mostrar a pista ao aluno, o servidor confere se ela não entrega a resposta e se não traz assunto impróprio; se houver qualquer problema, o Darwin mostra a pergunta-guia preparada pela nossa equipe, sem inteligência artificial.</p>
 
 <h2>Crianças e adolescentes</h2>
-<p>O uso é feito em turma, por indicação do professor ou da escola. Quem passa o código da turma ao aluno é o professor. Não há, hoje, outro mecanismo que verifique a idade do aluno ou colete o consentimento de pais ou responsáveis.</p>
-<div class="todo" role="note">[A DEFINIR PELO JOHN: consentimento do responsável, LGPD art. 14 — issue #10]. Ainda não está definido: base legal, forma de coletar e registrar o consentimento específico de pelo menos um dos pais ou do responsável, verificação desse consentimento e faixa etária atendida. Esta política não afirma conformidade com o art. 14 da LGPD enquanto essa decisão não existir.</div>
+<p>Em turma, o uso é feito por indicação do professor ou da escola, e quem passa o código da turma ao aluno é o professor. Para jogar sem turma, o aplicativo mostra antes um aviso para o aluno ler com o responsável, e só continua se o aluno marcar duas declarações: que tem 13 anos ou mais e que o responsável leu o aviso e concorda com o uso. Guardamos a data e a versão do aviso aceito.</p>
+<p>Essa marcação é uma <strong>declaração do próprio aluno</strong>, não um consentimento verificado: o aplicativo não comprova a idade do aluno nem confere quem é o responsável. O jogo sem turma não é destinado a menores de 13 anos. O aplicativo pede só um apelido e orienta o aluno a não usar o nome verdadeiro. O aluno, com o responsável, pode apagar a conta a qualquer momento pelo aplicativo (Perfil &gt; Apagar meus dados) ou pedir a exclusão pela página <a href="excluir-dados.html">Excluir meus dados</a>.</p>
 <p>O que existe hoje: coletamos apenas o necessário para o jogo funcionar (nome ou apelido, progresso e conversas); o aluno não precisa informar e-mail, telefone ou localização; não há anúncios nem venda de dados; e há exclusão dos dados dentro do aplicativo.</p>
 
 <h2>Por quanto tempo guardamos</h2>
-<p>Enquanto a turma estiver ativa ou até o pedido de exclusão. <strong>[A DEFINIR PELO JOHN: prazo máximo de retenção e eventual guarda de registro escolar]</strong></p>
-<p>Ao apagar os dados, eles são removidos do banco de dados em uso. Cópias de segurança do provedor podem manter o dado até o fim do prazo de retenção delas. <strong>[A DEFINIR: prazo de retenção das cópias de segurança do Supabase]</strong></p>
+<p>Sem turma: até o pedido de exclusão ou, no máximo, 180 dias sem abrir o aplicativo, quando a conta é apagada automaticamente. Em turma: enquanto o aluno estiver na turma ou até o pedido de exclusão; nesse caso os dados não são apagados por falta de uso. O Beagow não guarda registro escolar depois da exclusão.</p>
+<p>Ao apagar os dados, eles são removidos do banco de dados em uso. Cópias de segurança do provedor (Supabase) podem manter o dado até o fim do prazo de retenção delas, que é definido pelo Supabase conforme o plano contratado; essas cópias não são usadas para outro fim.</p>
 
 <h2>Seus direitos (LGPD, art. 18)</h2>
 <p>O titular, ou o responsável por ele, pode pedir: confirmação de que tratamos dados; acesso; correção; anonimização, bloqueio ou eliminação; portabilidade; informação sobre compartilhamento; e revogação do consentimento, quando ele for a base legal. Para exercer esses direitos, use a <a href="suporte.html">página de suporte</a>. O pedido de exclusão está descrito em <a href="excluir-dados.html">Excluir meus dados</a>.</p>
-<p>Hoje, a exclusão é automática dentro do aplicativo. Acesso, correção e portabilidade ainda não têm ferramenta própria: são atendidos por pedido. <strong>[A DEFINIR PELO JOHN: prazo e procedimento de resposta a pedidos de acesso e portabilidade]</strong></p>
+<p>Hoje, a exclusão é automática dentro do aplicativo. Acesso, correção e portabilidade ainda não têm ferramenta própria: são atendidos por pedido aberto na <a href="suporte.html">página de suporte</a>, sem dados pessoais no chamado, e respondidos no prazo da LGPD (art. 19).</p>
 
 <h2>Segurança</h2>
 <ul>
@@ -109,7 +109,7 @@
 
 <h2>Alterações</h2>
 <p>Esta política pode mudar. A data da última atualização aparece abaixo.</p>
-<p>Última atualização: 30/11/2026 (versão de trabalho).</p>
+<p>Última atualização: 30/11/2026 (versão 2).</p>
 </main>
 <footer><p>Beagow. Este site não usa cookies, rastreadores nem anúncios.</p></footer>
 </body>
