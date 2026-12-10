@@ -28,12 +28,13 @@
 <h2>Em linguagem simples (para o aluno)</h2>
 <ul>
 <li>Você pode jogar sem turma, com um apelido, ou entrar numa turma com o código que o professor passou. Não pedimos senha, e-mail, telefone, endereço nem localização.</li>
-<li>Use um apelido, nunca seu nome verdadeiro. Outros jogadores da liga veem seu apelido, seu avatar e seus pontos da semana. Não há conversa entre jogadores.</li>
+<li>Use um apelido, nunca seu nome verdadeiro. Outros jogadores veem seu apelido, seu avatar e seus pontos na liga ou, para quem é adulto, no ranking. Não há conversa entre jogadores.</li>
 <li>Guardamos seu apelido, o avatar que você escolheu na galeria, seu progresso nas lições e, se estiver numa turma, as conversas com o Mentor.</li>
 <li>Se você tem conta de adulto sem turma e usa o nivelamento ou os Testes, guardamos também o resultado. Os Testes não são avaliação psicológica e são só para adultos.</li>
-<li>Se quiser, você pode ligar sua conta ao Google ou à Apple para não perder o progresso. Não recebemos seu e-mail, seu nome nem sua foto dessas contas.</li>
+<li>Se quiser, você pode ligar sua conta ao Google ou à Apple para não perder o progresso. Não recebemos seu nome nem sua foto dessas contas. O Beagow pede também o e-mail, mas só o usa na hora de entrar e não o guarda, exceto se você for um testador convidado (veja "Como se entra").</li>
 <li>Quando você pede uma dica ao Darwin, o exercício (e, às vezes, a resposta que você marcou) pode ir para um serviço de inteligência artificial. Seu apelido não vai junto.</li>
 <li>Numa turma, seu professor vê seu nome ou apelido, seu progresso e suas conversas com o Mentor.</li>
+<li>Perto do fim do ano e de cada mês, você pode ver uma retrospectiva com os seus números. Dá para fechar. Se quiser compartilhar a imagem, o apelido só aparece se você marcar essa opção.</li>
 <li>Não há anúncios e não vendemos dados.</li>
 <li>Você pode apagar tudo em Perfil &gt; Apagar meus dados.</li>
 </ul>
@@ -46,7 +47,7 @@
 <li><strong>Sem turma:</strong> o aluno lê o aviso com o responsável, marca as duas declarações (13 anos ou mais; o responsável leu e concorda) e escolhe um apelido montado com as peças do aplicativo ou, quando o aplicativo permitir, escrito por ele. O apelido escrito passa por um filtro que barra palavrões, nomes comuns e contatos, mas o filtro não garante tudo. O apelido pode ser trocado depois, no Perfil.</li>
 <li><strong>Em turma:</strong> o aluno entra com o código da turma e informa como quer ser chamado pelo professor (até 80 caracteres). Pode ser um apelido. Quem já joga sem turma pode entrar numa turma e mantém o progresso. Ao sair da turma, o aluno volta a jogar sem turma com um apelido, que substitui o nome dado ao professor.</li>
 <li><strong>Conta de adulto:</strong> na criação da conta, a pessoa escolhe "Sou adulto (18 anos ou mais)" e aceita o aviso próprio. Veja <a href="#adultos">Contas de adultos (18+)</a>.</li>
-<li><strong>Login com Google ou Apple (opcional):</strong> serve só para recuperar a conta em outro aparelho. Do Google pedimos apenas a identificação básica da conta, sem e-mail, nome ou foto; da Apple (no iPhone), também sem e-mail e sem nome. Guardamos só um código embaralhado (hash) do identificador da conta, nunca o e-mail, o nome, a foto nem os tokens de acesso.</li>
+<li><strong>Login com Google ou Apple (opcional):</strong> serve para recuperar a conta em outro aparelho. Do Google e da Apple (no iPhone) pedimos a identificação da conta e o e-mail; não pedimos nome nem foto. Guardamos só um código embaralhado (hash) do identificador da conta, nunca o nome, a foto nem os tokens de acesso. O e-mail é usado apenas no momento do login, para reconhecer os testadores convidados do período de testes, e fica só na memória do servidor, sem ser gravado, a menos que esteja na lista de testadores. A lista de testadores (e-mails de adultos convidados pelo desenvolvedor, com acesso restrito) existe só durante o período de testes. Se o e-mail da sua conta estiver nela, o Beagow liga a sua conta de adulto a esse e-mail, e esse vínculo fica guardado até o fim do período de testes ou até você apagar a conta. Contas de quem não é testador não têm e-mail guardado.</li>
 </ul>
 
 <h2>Quais dados são tratados</h2>
@@ -54,30 +55,35 @@
 <thead><tr><th>Dado</th><th>Para quê</th></tr></thead>
 <tbody>
 <tr><td>Apelido (sem turma) ou nome informado ao entrar na turma (pode ser um apelido)</td><td>Identificar o aluno na liga, no ranking da turma e para o professor</td></tr>
-<tr><td>Avatar escolhido na galeria do aplicativo (só o identificador; não há envio de foto)</td><td>Mostrar o avatar no perfil e na liga</td></tr>
+<tr><td>Avatar escolhido na galeria do aplicativo (só o identificador; não há envio de foto)</td><td>Mostrar o avatar no perfil, na liga e, para adultos, no ranking</td></tr>
 <tr><td>Data e versão do aviso aceito e a declaração de 13 anos ou mais</td><td>Registrar o aceite do aviso ao responsável</td></tr>
-<tr><td>Tipo de conta (escolar ou adulto), data e versão da declaração de adulto, se houver</td><td>Separar o acesso ao grupo Preparatórios e as ligas de adultos e de estudantes</td></tr>
+<tr><td>Tipo de conta (escolar ou adulto), data e versão da declaração de adulto, se houver</td><td>Separar o acesso ao grupo Preparatórios e o ranking de adultos da liga de estudantes</td></tr>
 <tr><td>Turma a que o aluno pertence, se houver</td><td>Ligar o aluno à turma e ao professor</td></tr>
-<tr><td>Progresso: XP, moedas, corações, sequência de dias, itens, tentativas de lição, se cada resposta foi certa ou errada, cartões de revisão e a data do último acesso</td><td>Fazer o jogo funcionar, calcular pontos, agendar revisões e apagar contas paradas</td></tr>
-<tr><td>Grupo da liga semanal de quem joga sem turma (até 30 pessoas)</td><td>Montar a liga</td></tr>
+<tr><td>Progresso: XP, moedas, corações, sequência de dias, itens, tentativas de lição, se cada resposta foi certa ou errada, cartões de revisão, a nota de 0 a 10 de cada questão e a média de cada lição (vistas só pelo próprio aluno), as novidades já vistas, os anos concluídos e a data do último acesso</td><td>Fazer o jogo funcionar, calcular pontos, agendar revisões e apagar contas paradas</td></tr>
+<tr><td>Posição e XP: grupo da liga semanal para quem é menor e joga sem turma (até 30 pessoas); ranking único para quem tem conta de adulto</td><td>Montar a liga e o ranking</td></tr>
 <tr><td>Denúncias de apelido: quem denunciou, quem foi denunciado, o motivo escolhido numa lista e a decisão. O texto de apelidos recusados não é guardado, só um código embaralhado.</td><td>Moderar apelidos impróprios</td></tr>
 <tr><td>Hash do identificador da conta Google ou Apple, se o aluno ligar uma delas</td><td>Permitir entrar de novo em outro aparelho</td></tr>
 <tr><td>Mensagens do aluno ao Mentor e respostas (só em turma; até 2.000 caracteres por mensagem do aluno)</td><td>Mostrar o histórico, dar contexto ao Mentor e permitir que o professor acompanhe</td></tr>
 <tr><td>Sessão: um código de acesso assinado, guardado no cookie do navegador ou no cofre seguro do aparelho (aplicativo)</td><td>Manter o aluno conectado por até 30 dias</td></tr>
-<tr><td>Endereço IP: na memória do servidor e, para os limites de uso, só embaralhado (HMAC) num contador apagado em até um dia</td><td>Limitar o número de tentativas por minuto (proteção contra abuso)</td></tr>
+<tr><td>Endereço IP e código interno da conta: na memória do servidor e, para os limites de uso, só embaralhados (HMAC) em contadores de curta duração, apagados depois de cerca de um dia</td><td>Limitar o número de pedidos por minuto, hora ou dia (proteção contra abuso)</td></tr>
+<tr><td>Plataforma (Android, iPhone ou web), versão do aplicativo e data do primeiro uso pelo aplicativo, por conta</td><td>Saber quais versões estão em uso e avisar quando precisar atualizar</td></tr>
+<tr><td>Avaliação de exercício (joinha): o servidor conta quantas vezes cada exercício foi exibido, sem identificar o aluno. A partir da próxima versão do aplicativo, o aluno poderá votar 👍 ou 👎, e o voto, o exercício, a versão do exercício e a data ficam ligados ao aluno. Não há texto livre</td><td>Melhorar ou corrigir exercícios com problema</td></tr>
+<tr><td>E-mail de testador: só para contas de adulto cujo e-mail do Google ou da Apple está na lista de testadores (veja "Como se entra")</td><td>Reconhecer os testadores convidados durante o período de testes</td></tr>
 <tr><td>Nivelamento (opcional, conta de adulto): se cada resposta foi certa ou errada, as questões apresentadas, o andamento (aberto, concluído, abandonado ou pulado), o ano indicado, o resumo de acertos por ano e as datas</td><td>Indicar um ano para começar a trilha e permitir continuar de onde parou</td></tr>
 <tr><td>Testes (opcional, só adultos sem turma): versão e data do aceite do aviso; datas, etapas e versão de cada aplicação; enquanto o teste está em andamento, as questões apresentadas e as alternativas marcadas; depois de concluído, o resultado (no Teste de QI, a estimativa e a faixa; no vocacional, os campos de preferência; no perfil comportamental, a mistura dos quatro perfis) e os resumos de etapa</td><td>Aplicar o teste e mostrar o resultado à própria pessoa</td></tr>
 <tr><td>No Teste de QI, um código de cada questão já apresentada</td><td>Não repetir questões</td></tr>
+<tr><td>Retrospectiva, marcas de uso: por período, se a pessoa abriu a retrospectiva, se compartilhou e se dispensou o aviso, com as datas</td><td>Não mostrar de novo o aviso dispensado e contar o uso de forma agregada</td></tr>
+<tr><td>Retrospectiva, números: não é dado novo. É calculado na hora, a partir do progresso que já está na conta (lições, XP, tempo de estudo, sequência, matéria mais estudada, ano, liga, conquistas e testes feitos)</td><td>Mostrar a retrospectiva à própria pessoa</td></tr>
 <tr><td>Registro de liberação da área Testes para a conta (identificador interno e data), nas contas em que houve liberação individual</td><td>Registrar a liberação do acesso à área</td></tr>
 </tbody>
 </table>
 <p>Professores têm conta própria (com e-mail e senha, gerenciada pelo serviço de autenticação do banco de dados) para criar e acompanhar turmas.</p>
-<p>Não coletamos localização, contatos, fotos, microfone, identificador de publicidade, data de nascimento nem dados de pagamento. O aplicativo não usa ferramentas de análise de uso, rastreadores nem anúncios.</p>
+<p>Não coletamos localização, contatos, fotos, microfone, identificador de publicidade, data de nascimento nem dados de pagamento. O aplicativo não usa ferramentas de análise de uso de terceiros, rastreadores nem anúncios; a plataforma e a versão do aplicativo são dados do próprio Beagow, listados acima.</p>
 
 <h2>Quem pode ver o quê</h2>
 <ul>
 <li><strong>O próprio aluno</strong>: seu progresso e, em turma, suas conversas com o Mentor.</li>
-<li><strong>Outros jogadores</strong>: na liga, o apelido, o avatar e os pontos (XP) da semana; em turma, o ranking da turma. Não há chat entre jogadores nem perfil para abrir.</li>
+<li><strong>Outros jogadores</strong>: na liga, o apelido, o avatar e os pontos (XP) da semana; em turma, o ranking da turma; para quem tem conta de adulto, no ranking de adultos, também o total de pontos e a medalha (e o avatar). Não há chat entre jogadores nem perfil para abrir.</li>
 <li><strong>O professor da turma</strong>: nome ou apelido, progresso (inclusive o que o aluno jogou antes de entrar na turma) e conversas com o Mentor dos alunos da sua turma, e somente da sua turma. Ele também decide as denúncias de apelido da turma.</li>
 <li><strong>Quem denuncia</strong> nunca aparece para o denunciado. O denunciado recebe um aviso se o apelido dele for trocado.</li>
 <li><strong>Administradores do Beagow</strong>: a equipe que mantém a plataforma, com acesso restrito. Decidem as denúncias de quem joga sem turma. O acesso aos dados dos alunos é feito apenas por rotas do servidor.</li>
@@ -86,14 +92,13 @@
 <h2>Com quem os dados são compartilhados (operadores)</h2>
 <ul>
 <li><strong>Supabase</strong>: banco de dados e autenticação dos professores. Guarda os dados listados acima.</li>
-<li><strong>Vercel</strong>: hospeda o servidor do aplicativo (a API) e o site do jogo, por onde passam os pedidos do aplicativo.</li>
-<li><strong>Google e Apple</strong>: só quando o aluno escolhe entrar com essas contas; eles confirmam a identidade e o Beagow recebe apenas o identificador da conta.</li>
+<li><strong>Vercel</strong>: hospeda o servidor do aplicativo (a API), o site do jogo e as páginas informativas do Beagow (como esta), em beagow.com.br. A Vercel recebe dados técnicos de cada acesso ao site e ao aplicativo, como o endereço IP e o tipo de navegador ou aparelho (User-Agent), e os mantém nos registros dela pelo prazo dela. O código do Beagow não lê nem grava o User-Agent. Estas páginas não têm formulário, cookie nem rastreador.</li>
+<li><strong>Google e Apple</strong>: só quando o aluno escolhe entrar com essas contas; eles confirmam a identidade e o Beagow recebe o identificador da conta e o e-mail, usados como descrito em "Como se entra".</li>
 <li><strong>OpenRouter e os provedores de inteligência artificial que ele usa</strong>: recebem o conteúdo do exercício quando o aluno pede uma dica ao Darwin. Veja "Darwin: as dicas com inteligência artificial" abaixo.</li>
 <li><strong>Anthropic (inteligência artificial de terceiros)</strong>: só em turma, quando o Mentor está ligado. Cada mensagem do aluno ao Mentor, junto com parte da conversa anterior (até 16 mensagens), a matéria, a série e o tópico da turma, é enviada à Anthropic para gerar a resposta. O nome ou apelido do aluno não vai junto. Sem turma, nada é enviado ao Mentor.</li>
 </ul>
-<p>Este site informativo é hospedado no <strong>GitHub Pages</strong> e não recebe dados do aplicativo.</p>
 <p>Não vendemos dados, não os usamos para publicidade e não os compartilhamos com mais ninguém além dos operadores acima.</p>
-<p>Localização dos servidores: o banco de dados (Supabase) fica nos <strong>Estados Unidos</strong> (região us-east-2, Ohio) e o servidor do aplicativo (Vercel) roda nos <strong>Estados Unidos</strong> (região iad1, Washington, D.C.). A Anthropic e os provedores acessados pelo OpenRouter também tratam os dados fora do Brasil. Por isso há transferência internacional de dados (LGPD, art. 33), limitada ao necessário para o serviço funcionar.</p>
+<p>Localização dos servidores: o banco de dados (Supabase) fica nos <strong>Estados Unidos</strong> (região us-east-2, Ohio) e o servidor do aplicativo (Vercel) roda nos <strong>Estados Unidos</strong> (região cle1, Cleveland, Ohio). A Anthropic e os provedores acessados pelo OpenRouter também tratam os dados fora do Brasil. Por isso há transferência internacional de dados (LGPD, art. 33), limitada ao necessário para o serviço funcionar.</p>
 
 <h2>Darwin: as dicas com inteligência artificial</h2>
 <p>O Darwin é o beagle que dá dicas quando o aluno trava num exercício. Ele só aparece se o aluno tocar nele: usar o Darwin é opcional, e o jogo funciona normalmente sem ele. O Darwin não tem caixa de texto, então o aluno não escreve nada para ele. A dica com inteligência artificial só é usada depois que o aluno aceitou a versão do aviso que fala dela.</p>
@@ -107,9 +112,21 @@
 <p>O OpenRouter repassa o pedido a provedores de inteligência artificial que podem estar <strong>fora do Brasil</strong> (transferência internacional de dados) e que <strong>podem guardar e usar</strong> esse conteúdo segundo as regras deles. Por isso enviamos só o conteúdo do exercício, sem nada que identifique o aluno.</p>
 <p><strong>Nós não guardamos</strong> o que é enviado nem a resposta da inteligência artificial. Antes de mostrar a dica ao aluno, o servidor confere se ela não entrega a resposta e se não traz assunto impróprio; se houver qualquer problema, o Darwin mostra a pergunta-guia preparada pela nossa equipe, sem inteligência artificial.</p>
 
+<h2>Retrospectiva do ano e do mês</h2>
+<p>No fim do ano e de cada mês, o Beagow pode mostrar uma retrospectiva com os seus números do período, em cartões. É opcional: dá para fechar ou dispensar o aviso. Os números são calculados no servidor a partir do que o jogo já guarda, e só você os vê. Nada é enviado à inteligência artificial para montar a retrospectiva.</p>
+<p>Guardamos só se você abriu, compartilhou ou dispensou o aviso, e quando. Isso é apagado junto com a conta.</p>
+<p><strong>Cartão para compartilhar.</strong> A imagem é criada pelo servidor do Beagow quando você toca em compartilhar e é entregue ao seu aparelho; o servidor não a guarda depois de entregá-la. Ela leva os números do cartão, o período e a marca. Por padrão, a imagem sai sem apelido: o apelido só aparece se você marcar a opção de mostrá-lo (e, se o apelido não puder ser usado, aparece "Um aluno do Beagow"). A imagem não leva nome, escola, turma, e-mail, idade, foto nem código. Nada é publicado automaticamente: o compartilhamento só acontece quando a pessoa toca e escolhe o aplicativo ou o contato. Depois, quem recebe pode guardar e repassar, e o aplicativo escolhido segue as regras dele.</p>
+<p><strong>Comparação com outros.</strong> Na retrospectiva do ano, quando há contas suficientes (hoje, 500 contas com pontuação ou mais), ela pode dizer que você estudou mais do que uma parte das contas com pontos no Beagow. Usa só contagens do conjunto, sem mostrar nem identificar ninguém, e só aparece quando o resultado é favorável.</p>
+<p>Os números da retrospectiva são só para você e não são avaliação nem nota oficial.</p>
+
+<h2>Avaliar exercícios (joinha)</h2>
+<p>O servidor conta quantas vezes cada exercício foi exibido, sem identificar o aluno. A partir da próxima versão do aplicativo, depois de um exercício, o aluno poderá tocar em 👍 ou 👎. Será opcional e não mudará XP, corações nem a correção. Guardaremos o voto, o exercício, a versão do exercício e a data, ligados ao aluno, para ele poder trocar o voto. Não há campo de texto: o joinha é só o voto.</p>
+<p>Depois de 180 dias, a ligação do voto com o aluno é apagada, e fica apenas a contagem de votos por exercício, sem identificar ninguém. Apagar a conta apaga antes tudo o que está ligado ao aluno. Os votos só são vistos pela equipe do Beagow, de forma agregada, e nunca pelo professor, pela liga ou por terceiros.</p>
+
 <h2>Crianças e adolescentes</h2>
 <p>Em turma, o uso é feito por indicação do professor ou da escola, e quem passa o código da turma ao aluno é o professor. Para jogar sem turma, o aplicativo mostra antes um aviso para o aluno ler com o responsável, e só continua se o aluno marcar duas declarações: que tem 13 anos ou mais e que o responsável leu o aviso e concorda com o uso. Guardamos a data e a versão do aviso aceito.</p>
 <p>Essa marcação é uma <strong>declaração do próprio aluno</strong>, não um consentimento verificado: o aplicativo não comprova a idade do aluno nem confere quem é o responsável. O jogo sem turma não é destinado a menores de 13 anos. O aplicativo pede só um apelido, orienta o aluno a não usar o nome verdadeiro e não pede e-mail, telefone nem endereço. O aluno, com o responsável, pode apagar a conta a qualquer momento pelo aplicativo (Perfil &gt; Apagar meus dados) ou pedir a exclusão pela página <a href="excluir-dados.html">Excluir meus dados</a>.</p>
+<p>A retrospectiva e o cartão para compartilhar também valem para menores. Quem é menor vê um aviso curto antes de compartilhar, a imagem sai sem apelido por padrão, e compartilhar é sempre decisão de quem toca.</p>
 
 <h2 id="adultos">Contas de adultos (18+)</h2>
 <p>Ao criar a conta, o Beagow pergunta como a pessoa vai usar o aplicativo: "Estou na escola" ou "Sou adulto (18 anos ou mais)". Não pedimos data de nascimento nem documento. Quem escolhe a conta de adulto lê um aviso próprio e marca uma declaração: "Tenho 18 anos ou mais e li este aviso". Isso é uma declaração da própria pessoa: o aplicativo não comprova a idade. Quem entra pelo código de uma turma tem sempre conta escolar, e as contas que já existiam continuam escolares.</p>
@@ -117,16 +134,17 @@
 <p><strong>Dados a mais.</strong> Além dos dados de quem joga sem turma, a conta de adulto guarda o tipo de conta (adulto), a data da declaração e a versão do aviso aceito e, só se a pessoa usar, os dados do nivelamento e dos Testes descritos na tabela "Quais dados são tratados". Conta de adulto não tem a declaração do responsável.</p>
 <p><strong>Área Testes.</strong> É só para adultos (18 anos ou mais) sem turma; contas escolares e de menores não têm acesso, e a regra é aplicada no servidor. São três: Teste de QI (uma estimativa, sem valor oficial, não normatizado), Teste vocacional e Perfil comportamental: Águia, Gato, Lobo e Tubarão. <strong>Não é avaliação psicológica</strong>, não é diagnóstico nem certificado e não serve para seleção, concurso, escola ou trabalho. Antes de começar, a pessoa aceita um aviso, e "Sobre este teste" explica o método e os limites.</p>
 <p><strong>O que acontece com as respostas.</strong> Quando o teste é concluído, as alternativas marcadas e as questões apresentadas são apagadas e ficam o resultado, os resumos de etapa e, no QI, os códigos das questões já vistas. Ao refazer um teste, o resultado anterior é substituído. O resultado é mostrado só à própria pessoa: não há perfil público, ranking nem comparação entre pessoas, não é usado para publicidade e não é enviado a serviços de inteligência artificial.</p>
-<p><strong>Cartão para compartilhar.</strong> A imagem do resultado, ou só do convite, é criada no próprio aparelho ou navegador, apenas quando a pessoa toca. Ela não leva nome, apelido, avatar, e-mail, data ou código, e não é enviada ao Beagow. No aplicativo, fica em uma área temporária do app para abrir o compartilhamento do aparelho. Depois que a pessoa compartilha, quem recebe pode guardar e repassar, e o aplicativo ou serviço escolhido segue as regras dele.</p>
+<p><strong>Cartão do resultado dos Testes.</strong> A imagem do resultado, ou só do convite, é criada no próprio aparelho ou navegador, apenas quando a pessoa toca. Ela não leva nome, apelido, avatar, e-mail, data ou código, e não é enviada ao Beagow. No aplicativo, fica em uma área temporária do app para abrir o compartilhamento do aparelho. Depois que a pessoa compartilha, quem recebe pode guardar e repassar, e o aplicativo ou serviço escolhido segue as regras dele.</p>
 <p><strong>Páginas de convite (/convite).</strong> O link do cartão abre uma página pública sobre o teste, igual para todo mundo, sem cadastro, sem formulário e sem mostrar resultado de ninguém. Não usamos cookies nem rastreadores nela. Como em qualquer página da internet, o provedor de hospedagem (Vercel) recebe dados técnicos do acesso, como o endereço IP.</p>
-<p><strong>Liga só entre adultos.</strong> Contas de adulto jogam em grupos de liga separados, com até 30 contas de adulto. Contas escolares nunca ficam no mesmo grupo. Na liga, os outros jogadores veem o apelido, o avatar e os pontos (XP) da semana. Não há chat entre jogadores. Denúncias de apelido entre adultos são decididas pelos administradores do Beagow.</p>
+<p><strong>Ranking só entre adultos.</strong> Contas de adulto aparecem num ranking próprio, só com outros adultos, nas abas Semana e Geral. Contas escolares nunca aparecem nele. Só entra no ranking quem tem apelido e já tem pontos. Qualquer adulto que abrir o ranking vê o apelido, o avatar, os pontos (XP) da semana ou o total e a medalha de quem está nos primeiros lugares (hoje, os 50 primeiros), e vê a própria posição mesmo fora dessa lista. Não há chat entre jogadores. Denúncias de apelido entre adultos são decididas pelos administradores do Beagow.</p>
+<p><strong>Medalhas.</strong> As medalhas (Filhote, Rastro, Faro, Matilha e Alfa) mostram o seu total de pontos (XP) de estudo ao longo do tempo. São calculadas no servidor a partir do XP que você já tem e aparecem ao lado do apelido no ranking. Não guardamos nada a mais por causa delas.</p>
 <p><strong>Sem turma e sem Mentor.</strong> Conta de adulto não entra em turma escolar. Por isso o Mentor não fica disponível e nada é enviado à Anthropic.</p>
 <p><strong>Darwin.</strong> As dicas do Darwin funcionam como para os estudantes (veja "Darwin: as dicas com inteligência artificial"): a dica com inteligência artificial só é usada depois que o adulto aceitou o aviso que fala dela, e nunca são enviados o apelido nem o código de identificação da conta.</p>
-<p><strong>Voltar para o modo escola.</strong> Em Perfil, a conta de adulto pode passar para o modo escola. Ao fazer isso, o tipo de conta vira escolar, a data e a versão da declaração de adulto são apagadas, a conta sai do grupo de adultos da liga e precisa do aviso ao responsável para continuar. Essa mudança não tem volta: uma conta escolar nunca vira conta de adulto. Para ter uma conta de adulto, é preciso apagar a conta e criar outra. A troca também apaga o nivelamento e tudo dos Testes (aceite, aplicações, resultados, códigos de questões vistas e liberação), além das escolhas de ano feitas por padrão ou pelo nivelamento. O progresso nas lições fica.</p>
+<p><strong>Voltar para o modo escola.</strong> Em Perfil, a conta de adulto pode passar para o modo escola. Ao fazer isso, o tipo de conta vira escolar, a data e a versão da declaração de adulto são apagadas, a conta sai do ranking de adultos e precisa do aviso ao responsável para continuar. Essa mudança não tem volta: uma conta escolar nunca vira conta de adulto. Para ter uma conta de adulto, é preciso apagar a conta e criar outra. A troca também apaga o nivelamento e tudo dos Testes (aceite, aplicações, resultados, códigos de questões vistas e liberação), além das escolhas de ano feitas por padrão ou pelo nivelamento. O progresso nas lições fica.</p>
 <p><strong>Por quanto tempo e como apagar.</strong> Valem as mesmas regras de quem joga sem turma: os dados ficam até o pedido de exclusão ou, no máximo, 180 dias sem abrir o aplicativo, quando a conta é apagada automaticamente. O adulto pode apagar tudo a qualquer momento em Perfil &gt; Apagar meus dados ou pela página <a href="excluir-dados.html">Excluir meus dados</a>. Os dados da declaração de adulto ficam na própria conta e são apagados junto com ela. Isso inclui o nivelamento e os Testes.</p>
 
 <h2>Por quanto tempo guardamos</h2>
-<p>Sem turma: até o pedido de exclusão ou, no máximo, 180 dias sem abrir o aplicativo, quando a conta é apagada automaticamente. Em turma: enquanto o aluno estiver na turma ou até o pedido de exclusão; nesse caso os dados não são apagados por falta de uso. Denúncias de apelido são apagadas 180 dias depois da decisão, ou junto com a conta. O Beagow não guarda registro escolar depois da exclusão.</p>
+<p>Sem turma: até o pedido de exclusão ou, no máximo, 180 dias sem abrir o aplicativo, quando a conta é apagada automaticamente. Em turma: enquanto o aluno estiver na turma ou até o pedido de exclusão; nesse caso os dados não são apagados por falta de uso. Denúncias de apelido são apagadas 180 dias depois da decisão, ou junto com a conta. Os votos sobre exercícios seguem a regra da seção "Avaliar exercícios". O Beagow não guarda registro escolar depois da exclusão.</p>
 <p>Ao apagar os dados, eles são removidos do banco de dados em uso. Cópias de segurança do provedor (Supabase) podem manter o dado até o fim do prazo de retenção delas, que é definido pelo Supabase conforme o plano contratado; essas cópias não são usadas para outro fim.</p>
 
 <h2>Seus direitos (LGPD, art. 18)</h2>
@@ -138,14 +156,16 @@
 <li>O acesso aos dados dos alunos só acontece por rotas do servidor; o banco não é acessível diretamente pelo navegador.</li>
 <li>A sessão do aluno usa um código assinado; no navegador fica em cookie protegido (HttpOnly) e, no aplicativo, no cofre seguro do aparelho.</li>
 <li>Pontuação, correção e corações são decididos no servidor.</li>
-<li>Há limites de uso por minuto para reduzir abuso.</li>
+<li>Há limites de uso por minuto, hora ou dia para reduzir abuso.</li>
 <li>Entrar em uma turma exige o código, mas não há senha de aluno: quem souber o código pode entrar com qualquer nome. Por isso o professor deve compartilhar o código só com a turma.</li>
 <li>Quem entrou só com apelido, sem Google ou Apple, não tem como recuperar a conta se trocar de aparelho, apagar o aplicativo ou sair.</li>
 </ul>
 
 <h2>Alterações</h2>
 <p>Esta política pode mudar. A data da última atualização aparece abaixo.</p>
-<p>Última atualização: 05/12/2026 (versão 6).</p>
+<p>Última atualização: 10/12/2026 (versão 7).</p>
+
+<p class="oficial">Versão no site oficial: <a href="https://beagow.com.br/privacidade">https://beagow.com.br/privacidade</a></p>
 </main>
 <footer><p>Beagow. Este site não usa cookies, rastreadores nem anúncios.</p></footer>
 </body>
